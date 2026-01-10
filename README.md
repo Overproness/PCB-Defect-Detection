@@ -362,35 +362,3 @@ python phase3_advanced_techniques.py
 | **Phase1_Report.md**   | EDA and preprocessing documentation           |
 | **Phase2_Report.md**   | Baseline model design and training            |
 | **Phase3_Report.md**   | Advanced techniques implementation            |
-
----
-
-## Course Information
-
-**Course:** Deep Learning  
-**Project:** Open Ended Lab (OEL)  
-**Institution:** National University of Sciences & Technology (NUST)  
-**Semester:** 5  
-**Date:** December 2025
-
----
-
-## Evaluation Criteria
-
-| Criterion                    | Weight | Our Approach                                                                                                      |
-| ---------------------------- | ------ | ----------------------------------------------------------------------------------------------------------------- |
-| **Technical Implementation** | 40%    | ✓ Complete implementation of all phases<br>✓ Custom architecture + transfer learning<br>✓ Two advanced techniques |
-| **Performance & Results**    | 25%    | ✓ 90%+ test accuracy<br>✓ Comprehensive evaluation<br>✓ Statistical validation                                    |
-| **Analysis & Understanding** | 20%    | ✓ Detailed EDA with visualizations<br>✓ Thorough error analysis<br>✓ Model interpretability                       |
-| **Documentation**            | 15%    | ✓ Complete markdown reports<br>✓ Well-commented code<br>✓ Reproducible results                                    |
-
-**Expected Grade:** A/A+ based on comprehensive implementation and analysis
-
----
-
-## Acknowledgments
-
-- Dataset providers on Kaggle
-- PyTorch team for excellent framework
-- Research community for open-source pretrained models
-- Course instructors for project guidance
